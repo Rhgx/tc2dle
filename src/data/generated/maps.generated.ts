@@ -1,6 +1,6 @@
 import type { Tc2Map } from "../../types";
 
-export const mapsGeneratedAt = "2026-11-08T14:21:11.897Z";
+export const mapsGeneratedAt = "2026-12-19T17:25:48.432Z";
 export const maps: Tc2Map[] = [
   {
     "name": "1979 Effect",
@@ -70,7 +70,7 @@ export const maps: Tc2Map[] = [
     "gameMode": "Payload",
     "group": "Standard",
     "status": "Active",
-    "imageUrl": "tc2-assets/maps/banana-shore-f4ed4cfc9a.webp"
+    "imageUrl": "tc2-assets/maps/banana-shore-520aeae42b.webp"
   },
   {
     "name": "Baseplate",
@@ -477,6 +477,13 @@ export const maps: Tc2Map[] = [
     "group": "Special",
     "status": "Active",
     "imageUrl": "tc2-assets/maps/pineyard-b1abcda393.webp"
+  },
+  {
+    "name": "Pirate Bay",
+    "gameMode": "Vs. Bosses",
+    "group": "Special",
+    "status": "Active (Rare)",
+    "imageUrl": "tc2-assets/maps/pirate-bay-fec46e3b5e.webp"
   },
   {
     "name": "Power Plant",

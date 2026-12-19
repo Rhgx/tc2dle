@@ -128,7 +128,12 @@ async function writeAsset(url: string, outputPath: string, directoryPath: string
   }
 
   // The wiki image CDN serves a Cloudflare challenge to requests without a wiki Referer.
-  const response = await fetch(url, { headers: { Referer: "https://typicalcolors2.fandom.com/" } });
+  let response = await fetch(url, { headers: { Referer: "https://typicalcolors2.fandom.com/" } });
+  // Fandom can challenge even requests with a Referer. Only proxy public wiki images.
+  if (response.status === 403 && url.startsWith("https://static.wikia.nocookie.net/tc2/")) {
+    await response.body?.cancel();
+    response = await fetch(`https://wsrv.nl/?url=${encodeURIComponent(url.slice(8))}&output=png`);
+  }
   if (!response.ok) throw new Error(`Asset request failed with ${response.status}: ${url}`);
   const bytes = Buffer.from(await response.arrayBuffer());
   await writeWebpAsset(bytes, outputPath);

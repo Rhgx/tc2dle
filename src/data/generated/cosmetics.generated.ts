@@ -1,6 +1,6 @@
 import type { Cosmetic } from "../../types";
 
-export const cosmeticsGeneratedAt = "2026-11-08T14:21:11.897Z";
+export const cosmeticsGeneratedAt = "2026-12-19T17:25:48.432Z";
 export const cosmetics: Cosmetic[] = [
   {
     "name": "300th",
@@ -287,7 +287,7 @@ export const cosmetics: Cosmetic[] = [
     "slots": [
       "Head"
     ],
-    "imageUrl": "tc2-assets/cosmetics/batter-s-helmet-0dadf07127.webp"
+    "imageUrl": "tc2-assets/cosmetics/batter-s-helmet-68aff18092.webp"
   },
   {
     "name": "Battle Bronco",
@@ -452,6 +452,18 @@ export const cosmetics: Cosmetic[] = [
       "Head"
     ],
     "imageUrl": "tc2-assets/cosmetics/bone-dome-224485fa83.webp"
+  },
+  {
+    "name": "Boutique Baubles",
+    "usedBy": [
+      "Annihilator",
+      "Agent"
+    ],
+    "slots": [
+      "Head",
+      "Misc"
+    ],
+    "imageUrl": "tc2-assets/cosmetics/boutique-baubles-a2931cb6b9.webp"
   },
   {
     "name": "Bowling Bob",
@@ -620,6 +632,17 @@ export const cosmetics: Cosmetic[] = [
     "imageUrl": "tc2-assets/cosmetics/bushman-54dd318183.webp"
   },
   {
+    "name": "Cabin Fever",
+    "usedBy": [
+      "All Classes"
+    ],
+    "slots": [
+      "Body",
+      "Misc"
+    ],
+    "imageUrl": "tc2-assets/cosmetics/cabin-fever-6cd44d892d.webp"
+  },
+  {
     "name": "Camo Cap",
     "usedBy": [
       "Trooper"
@@ -627,7 +650,7 @@ export const cosmetics: Cosmetic[] = [
     "slots": [
       "Head"
     ],
-    "imageUrl": "tc2-assets/cosmetics/camo-cap-3777ca9bc5.webp"
+    "imageUrl": "tc2-assets/cosmetics/camo-cap-6e18ab4caa.webp"
   },
   {
     "name": "Camp Sniping",
@@ -1475,6 +1498,16 @@ export const cosmetics: Cosmetic[] = [
     "imageUrl": "tc2-assets/cosmetics/firefighter-4ead5973db.webp"
   },
   {
+    "name": "Fireside Fur",
+    "usedBy": [
+      "Doctor"
+    ],
+    "slots": [
+      "Head"
+    ],
+    "imageUrl": "tc2-assets/cosmetics/fireside-fur-77d73975fc.webp"
+  },
+  {
     "name": "First Impression",
     "usedBy": [
       "Flanker"
@@ -1560,7 +1593,7 @@ export const cosmetics: Cosmetic[] = [
     "slots": [
       "Head"
     ],
-    "imageUrl": "tc2-assets/cosmetics/football-helmet-797ece328c.webp"
+    "imageUrl": "tc2-assets/cosmetics/football-helmet-f2e18587c9.webp"
   },
   {
     "name": "Frantic Field Nurse",
@@ -1686,7 +1719,7 @@ export const cosmetics: Cosmetic[] = [
       "Body",
       "Head"
     ],
-    "imageUrl": "tc2-assets/cosmetics/gi-joseph-46abb3a99e.webp"
+    "imageUrl": "tc2-assets/cosmetics/gi-joseph-9356e1bb16.webp"
   },
   {
     "name": "Godsmith",
@@ -2499,6 +2532,16 @@ export const cosmetics: Cosmetic[] = [
     "imageUrl": "tc2-assets/cosmetics/medieval-practice-ecd64b794c.webp"
   },
   {
+    "name": "Merrymaker",
+    "usedBy": [
+      "All Classes"
+    ],
+    "slots": [
+      "Head"
+    ],
+    "imageUrl": "tc2-assets/cosmetics/merrymaker-27cd7b2703.webp"
+  },
+  {
     "name": "Messy Monday",
     "usedBy": [
       "Mechanic"
@@ -2807,6 +2850,16 @@ export const cosmetics: Cosmetic[] = [
     "imageUrl": "tc2-assets/cosmetics/nimble-sash-59944ed8ad.webp"
   },
   {
+    "name": "Nippy Neglector",
+    "usedBy": [
+      "Marksman"
+    ],
+    "slots": [
+      "Head"
+    ],
+    "imageUrl": "tc2-assets/cosmetics/nippy-neglector-4b28322a15.webp"
+  },
+  {
     "name": "Observer",
     "usedBy": [
       "Marksman"
@@ -2972,7 +3025,7 @@ export const cosmetics: Cosmetic[] = [
     "slots": [
       "Head"
     ],
-    "imageUrl": "tc2-assets/cosmetics/paperboy-64b2abcea1.webp"
+    "imageUrl": "tc2-assets/cosmetics/paperboy-044e20d7cd.webp"
   },
   {
     "name": "Paranoid Paramedic",
@@ -3071,7 +3124,7 @@ export const cosmetics: Cosmetic[] = [
     "slots": [
       "Head"
     ],
-    "imageUrl": "tc2-assets/cosmetics/pigeon-mask-3535c67877.webp"
+    "imageUrl": "tc2-assets/cosmetics/pigeon-mask-69a72e39bc.webp"
   },
   {
     "name": "Pillow Fort",
@@ -3327,7 +3380,7 @@ export const cosmetics: Cosmetic[] = [
     "slots": [
       "Head"
     ],
-    "imageUrl": "tc2-assets/cosmetics/rider-be79878e46.webp"
+    "imageUrl": "tc2-assets/cosmetics/rider-b31587d2de.webp"
   },
   {
     "name": "Rider's Rag",
@@ -3395,6 +3448,16 @@ export const cosmetics: Cosmetic[] = [
       "Misc"
     ],
     "imageUrl": "tc2-assets/cosmetics/rough-patch-e75338f45b.webp"
+  },
+  {
+    "name": "Round Cap",
+    "usedBy": [
+      "Agent"
+    ],
+    "slots": [
+      "Head"
+    ],
+    "imageUrl": "tc2-assets/cosmetics/round-cap-29adc6c0a4.webp"
   },
   {
     "name": "Royal Rags",
@@ -3801,7 +3864,7 @@ export const cosmetics: Cosmetic[] = [
     "slots": [
       "Head"
     ],
-    "imageUrl": "tc2-assets/cosmetics/soldier-of-athens-c09504e281.webp"
+    "imageUrl": "tc2-assets/cosmetics/soldier-of-athens-4f4b073c45.webp"
   },
   {
     "name": "Soldier on Safari",
@@ -3864,7 +3927,7 @@ export const cosmetics: Cosmetic[] = [
     "slots": [
       "Head"
     ],
-    "imageUrl": "tc2-assets/cosmetics/spiked-raider-3e55fd46b5.webp"
+    "imageUrl": "tc2-assets/cosmetics/spiked-raider-54af52a274.webp"
   },
   {
     "name": "Spring Casual",
@@ -4450,7 +4513,7 @@ export const cosmetics: Cosmetic[] = [
     "slots": [
       "Head"
     ],
-    "imageUrl": "tc2-assets/cosmetics/ushanka-ad746cf178.webp"
+    "imageUrl": "tc2-assets/cosmetics/ushanka-1349c43f29.webp"
   },
   {
     "name": "Vae Victis",
@@ -4603,6 +4666,16 @@ export const cosmetics: Cosmetic[] = [
     "imageUrl": "tc2-assets/cosmetics/warranty-void-1c488baa75.webp"
   },
   {
+    "name": "Wartime Warmth",
+    "usedBy": [
+      "Trooper"
+    ],
+    "slots": [
+      "Head"
+    ],
+    "imageUrl": "tc2-assets/cosmetics/wartime-warmth-a4794c7eaf.webp"
+  },
+  {
     "name": "Water Boy",
     "usedBy": [
       "Flanker"
@@ -4633,6 +4706,18 @@ export const cosmetics: Cosmetic[] = [
       "Head"
     ],
     "imageUrl": "tc2-assets/cosmetics/welding-mask-a11e4827a1.webp"
+  },
+  {
+    "name": "Westward",
+    "usedBy": [
+      "Brute"
+    ],
+    "slots": [
+      "Body",
+      "Head",
+      "Misc"
+    ],
+    "imageUrl": "tc2-assets/cosmetics/westward-01a5c8b759.webp"
   },
   {
     "name": "Whereville Wardrobe",

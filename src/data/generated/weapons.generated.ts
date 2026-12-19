@@ -1,6 +1,6 @@
 import type { Weapon } from "../../types";
 
-export const weaponsGeneratedAt = "2026-11-08T14:21:11.896Z";
+export const weaponsGeneratedAt = "2026-12-19T17:25:48.431Z";
 export const weapons: Weapon[] = [
   {
     "name": "50-AE",
@@ -38,7 +38,7 @@ export const weapons: Weapon[] = [
         "text": "20% slower firing speed."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/50-ae-dbf003d959.webp",
+    "iconUrl": "tc2-assets/weapons/50-ae-8d1dab0543.webp",
     "types": [
       "Hitscan"
     ]
@@ -69,7 +69,7 @@ export const weapons: Weapon[] = [
         "text": "-35% damage vs players."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/acid-trader-54696cbcec.webp",
+    "iconUrl": "tc2-assets/weapons/acid-trader-aa4f49e4b8.webp",
     "types": [
       "Hitscan"
     ]
@@ -181,7 +181,7 @@ export const weapons: Weapon[] = [
         "text": "This weapon holsters 50% slower."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/amputator-d0a066b7ac.webp",
+    "iconUrl": "tc2-assets/weapons/amputator-e56ed00093.webp",
     "types": [
       "Melee"
     ]
@@ -338,7 +338,7 @@ export const weapons: Weapon[] = [
         "text": "Deals 20% less damage under 40 studs and over 120 studs."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/awsm-sce-98ce5d3ab0.webp",
+    "iconUrl": "tc2-assets/weapons/awsm-sce-9a7b41698d.webp",
     "types": [
       "Hitscan"
     ]
@@ -415,7 +415,7 @@ export const weapons: Weapon[] = [
         "text": "Crit targets under 25% health."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/bat-9703426a92.webp",
+    "iconUrl": "tc2-assets/weapons/bat-c20946dc13.webp",
     "types": [
       "Melee"
     ]
@@ -493,7 +493,7 @@ export const weapons: Weapon[] = [
         "text": "Rage increases through damage done or taken."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/battalion-s-backup-e40679e83f.webp",
+    "iconUrl": "tc2-assets/weapons/battalion-s-backup-a68544cd9c.webp",
     "types": [
       "Melee"
     ]
@@ -526,10 +526,10 @@ export const weapons: Weapon[] = [
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "15% slower move speed while active."
+        "text": "-15% slower move speed while active."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/battle-axe-064f68e589.webp",
+    "iconUrl": "tc2-assets/weapons/battle-axe-288924586f.webp",
     "types": [
       "Melee"
     ]
@@ -674,7 +674,7 @@ export const weapons: Weapon[] = [
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "10% slower move speed on wearer."
+        "text": "-10% slower move speed on wearer."
       }
     ],
     "iconUrl": "tc2-assets/weapons/black-death-c94898e9a3.webp",
@@ -739,19 +739,9 @@ export const weapons: Weapon[] = [
     "ammo": null,
     "attributes": [
       {
-        "kind": "positive",
-        "label": "Positive trait",
-        "text": "+67% Supercharge build rate on wounded patients."
-      },
-      {
-        "kind": "positive",
-        "label": "Positive trait",
-        "text": "+40% longer healing range."
-      },
-      {
         "kind": "neutral",
         "label": "Neutral note",
-        "text": "Supercharge provides a 2.5 second burst of mini-crits."
+        "text": "Supercharge provides a 2 second burst of mini-crits."
       },
       {
         "kind": "neutral",
@@ -762,6 +752,11 @@ export const weapons: Weapon[] = [
         "kind": "neutral",
         "label": "Neutral note",
         "text": "Supercharge is divided into 4 separate charges."
+      },
+      {
+        "kind": "positive",
+        "label": "Positive trait",
+        "text": "Can capture objectives while Supercharged."
       }
     ],
     "iconUrl": "tc2-assets/weapons/blood-doctor-b6dba9a03c.webp",
@@ -1009,7 +1004,7 @@ export const weapons: Weapon[] = [
         "text": "Blunder'd! Bomb explosions after a cannonball impact will deal mini-crits to impact victims."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/blunderbrass-eac99683f3.webp",
+    "iconUrl": "tc2-assets/weapons/blunderbrass-b067b22216.webp",
     "types": [
       "Projectile"
     ]
@@ -1040,7 +1035,7 @@ export const weapons: Weapon[] = [
         "text": "This weapon reloads its entire clip at once."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/boonie-blaster-2ac4048681.webp",
+    "iconUrl": "tc2-assets/weapons/boonie-blaster-293fb3ea53.webp",
     "types": [
       "Hitscan"
     ]
@@ -1122,7 +1117,7 @@ export const weapons: Weapon[] = [
         "text": "20% slower firing speed."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/boxing-gloves-281c05f89a.webp",
+    "iconUrl": "tc2-assets/weapons/boxing-gloves-1eddb787af.webp",
     "types": [
       "Melee"
     ]
@@ -1220,7 +1215,7 @@ export const weapons: Weapon[] = [
         "text": "20% slower firing speed."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/brooklyn-basher-84b20c1121.webp",
+    "iconUrl": "tc2-assets/weapons/brooklyn-basher-1871917bd4.webp",
     "types": [
       "Melee"
     ]
@@ -1261,7 +1256,7 @@ export const weapons: Weapon[] = [
         "text": "Rage increases through damage done or taken."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/buff-banner-2eb9ff384e.webp",
+    "iconUrl": "tc2-assets/weapons/buff-banner-811e17a45f.webp",
     "types": [
       "Utility"
     ]
@@ -1341,7 +1336,7 @@ export const weapons: Weapon[] = [
         "text": "20% slower firing speed."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/bullet-stormer-15d17c7654.webp",
+    "iconUrl": "tc2-assets/weapons/bullet-stormer-7001344de4.webp",
     "types": [
       "Hitscan"
     ]
@@ -1379,7 +1374,7 @@ export const weapons: Weapon[] = [
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "20% slower firing speed."
+        "text": "-20% slower firing speed."
       },
       {
         "kind": "negative",
@@ -1722,12 +1717,7 @@ export const weapons: Weapon[] = [
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "Snowball extinguishes teammates. (Unlisted)"
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "Projectile deals -80% damage."
+        "text": "Snowball can extinguishe teammates."
       },
       {
         "kind": "negative",
@@ -1750,7 +1740,7 @@ export const weapons: Weapon[] = [
         "text": "Snow-Blind only applies at greater than 6 studs and lasts 3 seconds."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/cold-shoulder-bc82567dc0.webp",
+    "iconUrl": "tc2-assets/weapons/cold-shoulder-be800ea4a0.webp",
     "types": [
       "Melee",
       "Projectile"
@@ -1833,7 +1823,7 @@ export const weapons: Weapon[] = [
         "text": "Rage increases through damage done or taken."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/concheror-7d7a5d1d2f.webp",
+    "iconUrl": "tc2-assets/weapons/concheror-b8edd06223.webp",
     "types": [
       "Utility"
     ]
@@ -1930,6 +1920,11 @@ export const weapons: Weapon[] = [
         "kind": "negative",
         "label": "Negative trait",
         "text": "25% less accurate."
+      },
+      {
+        "kind": "negative",
+        "label": "Negative trait",
+        "text": "-25% less accurate."
       }
     ],
     "iconUrl": "tc2-assets/weapons/conventional-9fceae7814.webp",
@@ -2048,7 +2043,7 @@ export const weapons: Weapon[] = [
         "text": "-50% reduction in push force taken from damage and airblast."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/crowbar-929f7cce41.webp",
+    "iconUrl": "tc2-assets/weapons/crowbar-79f9df2871.webp",
     "types": [
       "Melee"
     ]
@@ -2074,14 +2069,14 @@ export const weapons: Weapon[] = [
         "text": "Always crits."
       },
       {
-        "kind": "positive",
-        "label": "Positive trait",
-        "text": "Deals mini-crits while the wielder is blast jumping."
+        "kind": "neutral",
+        "label": "Neutral note",
+        "text": "The first hit will creates an explosion which deals 70 damage."
       },
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "No self inflicted blast damage taken while airborne."
+        "text": "Deals mini-crits while the wielder is blast jumping."
       },
       {
         "kind": "negative",
@@ -2091,20 +2086,10 @@ export const weapons: Weapon[] = [
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "This weapon deploys 50% slower."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "50% more knockback vulnerability."
-      },
-      {
-        "kind": "neutral",
-        "label": "Neutral note",
-        "text": "The first hit will creates an explosion which deals 60 damage."
+        "text": "+30% more knockback vulnerability."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/cuteness-overload-381f591353.webp",
+    "iconUrl": "tc2-assets/weapons/cuteness-overload-761d1ef836.webp",
     "types": [
       "Melee"
     ]
@@ -2150,7 +2135,7 @@ export const weapons: Weapon[] = [
         "text": "This weapon will reload when not active."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/dairy-douser-30e36d84c3.webp",
+    "iconUrl": "tc2-assets/weapons/dairy-douser-7c82f0c760.webp",
     "types": [
       "Utility"
     ]
@@ -2193,7 +2178,7 @@ export const weapons: Weapon[] = [
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "10% slower move speed on wearer."
+        "text": "-10% slower move speed on wearer."
       }
     ],
     "iconUrl": "tc2-assets/weapons/darkness-cc701682a3.webp",
@@ -2361,7 +2346,7 @@ export const weapons: Weapon[] = [
         "text": "Alt Fire: Release a blast of air that pushes enemies and projectiles and extinguish teammates that are on fire."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/degreaser-1c65161c28.webp",
+    "iconUrl": "tc2-assets/weapons/degreaser-f00bd54bea.webp",
     "types": [
       "Projectile"
     ]
@@ -2673,7 +2658,7 @@ export const weapons: Weapon[] = [
         "text": "-50% less rampup."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/direct-hit-9e5c2e8cde.webp",
+    "iconUrl": "tc2-assets/weapons/direct-hit-701c3c6bee.webp",
     "types": [
       "Projectile"
     ]
@@ -2694,7 +2679,7 @@ export const weapons: Weapon[] = [
         "text": "Allows the Agent to disguise herself as an enemy or a friendly player."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/sapper-7bee1a187e.webp",
+    "iconUrl": "tc2-assets/weapons/sapper-72a94936a1.webp",
     "types": [
       "PDA"
     ]
@@ -2804,37 +2789,22 @@ export const weapons: Weapon[] = [
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "No move speed penalty while aiming."
+        "text": "While Scoped: +40% faster move speed."
       },
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "+25% charge rate."
+        "text": "+35% faster unscope speed."
       },
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "Damage starts at zero while charging."
+        "text": "While Scoped: Movement speed negatively scales with charge."
       },
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "Lose scope on full charge."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "-50% zoom reduction."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "-20% damage penalty."
-      },
-      {
-        "kind": "neutral",
-        "label": "Neutral note",
-        "text": "Deals 20% less damage under 40 studs and over 120 studs."
+        "text": "-45% headshot damage."
       }
     ],
     "iconUrl": "tc2-assets/weapons/efficient-eliminator-6b2dc01166.webp",
@@ -2849,41 +2819,31 @@ export const weapons: Weapon[] = [
     ],
     "slot": "Primary",
     "source": "Shop",
-    "capacity": 4,
-    "ammo": Infinity,
+    "capacity": Infinity,
+    "ammo": null,
     "attributes": [
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "On Hit: Reduces healing from all sources recieved and sets your target on fire for 3 seconds."
+        "text": "Does not require ammo or reloading."
       },
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "Weapon fires a single bullet with no spread."
-      },
-      {
-        "kind": "positive",
-        "label": "Positive trait",
-        "text": "Does not require ammo."
+        "text": "This weapon has no spread."
       },
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "Healing effect and afterburn duration is reduced over distance."
+        "text": "-45% damage penalty."
       },
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "-30% damage penalty."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "Deals only 20% damage to buildings."
+        "text": "Deals only 50% damage to buildings."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/einsteinium-caa13db0d7.webp",
+    "iconUrl": "tc2-assets/weapons/einsteinium-f1ffd66b70.webp",
     "types": [
       "PDA"
     ]
@@ -2965,7 +2925,7 @@ export const weapons: Weapon[] = [
         "text": "On Miss: Hit yourself. Idiot."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/equalizer-43e149c3c5.webp",
+    "iconUrl": "tc2-assets/weapons/equalizer-318a1f7e66.webp",
     "types": [
       "Melee"
     ]
@@ -3098,7 +3058,7 @@ export const weapons: Weapon[] = [
         "text": "Upgrades, repairs, and speeds up construction of friendly buildings on hit."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/eureka-effect-aba1ba6fbd.webp",
+    "iconUrl": "tc2-assets/weapons/eureka-effect-de960897e0.webp",
     "types": [
       "PDA"
     ]
@@ -3134,7 +3094,7 @@ export const weapons: Weapon[] = [
         "text": "-20% damage penalty."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/eviction-notice-82d88dea1e.webp",
+    "iconUrl": "tc2-assets/weapons/eviction-notice-0f96a120d5.webp",
     "types": [
       "Melee"
     ]
@@ -3186,7 +3146,7 @@ export const weapons: Weapon[] = [
         "text": "-20% damage penalty."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/family-business-71585564d4.webp",
+    "iconUrl": "tc2-assets/weapons/family-business-6e8ae7c300.webp",
     "types": [
       "Hitscan"
     ]
@@ -3227,7 +3187,7 @@ export const weapons: Weapon[] = [
         "text": "On Hit Teammate: Remove debuffs on teammate and restores 50 health."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/fire-extinguisher-eb1c2ebf4b.webp",
+    "iconUrl": "tc2-assets/weapons/fire-extinguisher-7fcfb93632.webp",
     "types": [
       "Melee"
     ]
@@ -3250,7 +3210,7 @@ export const weapons: Weapon[] = [
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "Gain 50% of base health on kill which overheals."
+        "text": "On Kill: Restore +20 HP and up to +100 HP from self-damage taken."
       },
       {
         "kind": "positive",
@@ -3260,27 +3220,22 @@ export const weapons: Weapon[] = [
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "When spun up: -100% healing from healers."
+        "text": "On Shot Fired: Take 3 damage."
       },
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "On shot fired: Take 2 damage."
+        "text": "-30% less healing from all sources on wearer."
       },
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "+50% faster overheal decay."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "-50% slower recharge rate for all rechargeable weapons."
+        "text": "This weapon cannot deal crits or mini-crits."
       }
     ],
     "iconUrl": "tc2-assets/weapons/first-responder-848719cc94.webp",
     "types": [
-      "Healing"
+      "Utility"
     ]
   },
   {
@@ -3309,7 +3264,7 @@ export const weapons: Weapon[] = [
         "text": "Increased launch power on thrown lunchbox items."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/fists-c34773b98f.webp",
+    "iconUrl": "tc2-assets/weapons/fists-dfecda1346.webp",
     "types": [
       "Melee"
     ]
@@ -3350,7 +3305,7 @@ export const weapons: Weapon[] = [
         "text": "This weapon deploys and holsters 100% slower."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/fists-of-steel-5208062763.webp",
+    "iconUrl": "tc2-assets/weapons/fists-of-steel-ace4f44167.webp",
     "types": [
       "Melee"
     ]
@@ -3443,7 +3398,7 @@ export const weapons: Weapon[] = [
         "text": "-100% reduction in push force taken from damage and airblasts."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/friendly-fire-foiler-1c90e020a3.webp",
+    "iconUrl": "tc2-assets/weapons/friendly-fire-foiler-671166d65e.webp",
     "types": [
       "Hitscan"
     ]
@@ -3559,15 +3514,10 @@ export const weapons: Weapon[] = [
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "10% faster move speed on wearer while active."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "10% bullet damage vulnerability on wearer."
+        "text": "+10% faster move speed on wearer while active."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/furious-flagxe-e45cf151ce.webp",
+    "iconUrl": "tc2-assets/weapons/furious-flagxe-987117b7fa.webp",
     "types": [
       "Melee"
     ]
@@ -3659,7 +3609,7 @@ export const weapons: Weapon[] = [
         "text": "Wearer deals 3x stomp damage."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/galway-greaves-d2596d1ee5.webp",
+    "iconUrl": "tc2-assets/weapons/galway-greaves-86fc2be41d.webp",
     "types": [
       "Utility"
     ]
@@ -3965,11 +3915,6 @@ export const weapons: Weapon[] = [
         "kind": "negative",
         "label": "Negative trait",
         "text": "-25% clip size."
-      },
-      {
-        "kind": "neutral",
-        "label": "Neutral note",
-        "text": "Kyoto at all costs, victory at all costs"
       }
     ],
     "iconUrl": "tc2-assets/weapons/great-unifier-a8d894a525.webp",
@@ -4195,7 +4140,7 @@ export const weapons: Weapon[] = [
         "text": "Upgrades, repairs, and speeds up construction of friendly buildings on hit."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/gunslinger-525934b6c3.webp",
+    "iconUrl": "tc2-assets/weapons/gunslinger-d5684fcc97.webp",
     "types": [
       "PDA"
     ]
@@ -4257,7 +4202,7 @@ export const weapons: Weapon[] = [
         "text": "-15% damage penalty."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/gutbuster-08d9e392e1.webp",
+    "iconUrl": "tc2-assets/weapons/gutbuster-63e7abdf4b.webp",
     "types": [
       "Hitscan"
     ]
@@ -4334,12 +4279,12 @@ export const weapons: Weapon[] = [
         "text": "+7% faster move speed on wearer."
       },
       {
-        "kind": "neutral",
-        "label": "Neutral note",
-        "text": "Does not increase metal gained from small and medium ammo packs. (Unlisted)"
+        "kind": "negative",
+        "label": "Negative trait",
+        "text": "Does not increase metal gained from small and medium ammo packs."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/heavy-metal-60459181cf.webp",
+    "iconUrl": "tc2-assets/weapons/heavy-metal-a90ad72ef3.webp",
     "types": [
       "Utility"
     ]
@@ -4385,7 +4330,7 @@ export const weapons: Weapon[] = [
         "text": "Knockback reduced by -20% when aiming."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/hermits-haversack-2afcb4caaf.webp",
+    "iconUrl": "tc2-assets/weapons/hermits-haversack-bbb6991a64.webp",
     "types": [
       "Utility"
     ]
@@ -4411,7 +4356,7 @@ export const weapons: Weapon[] = [
         "text": "Crit targets under 25% health."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/holy-mackerel-9b7ae79e75.webp",
+    "iconUrl": "tc2-assets/weapons/holy-mackerel-0303635d69.webp",
     "types": [
       "Melee"
     ]
@@ -4503,7 +4448,7 @@ export const weapons: Weapon[] = [
         "text": "-25% damage vs players."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/hotwire-b33160a582.webp",
+    "iconUrl": "tc2-assets/weapons/hotwire-64e6bd7d18.webp",
     "types": [
       "PDA"
     ]
@@ -4595,7 +4540,7 @@ export const weapons: Weapon[] = [
         "text": "-45% max reserve ammo. (Unlisted)"
       }
     ],
-    "iconUrl": "tc2-assets/weapons/huntsman-d943e8ec92.webp",
+    "iconUrl": "tc2-assets/weapons/huntsman-4310c9f38c.webp",
     "types": [
       "Projectile"
     ]
@@ -4636,7 +4581,7 @@ export const weapons: Weapon[] = [
         "text": "-20 max health on wearer."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/icicle-1e7baf79d8.webp",
+    "iconUrl": "tc2-assets/weapons/icicle-068df391e9.webp",
     "types": [
       "Melee"
     ]
@@ -4982,12 +4927,7 @@ export const weapons: Weapon[] = [
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "Honorbound: Once drawn, sheathing deals 25 damage to yourself unless it kills."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "+25% damage vulnerability on wearer."
+        "text": "Honorbound: Once drawn, sheathing deals 50 damage to yourself unless it kills."
       },
       {
         "kind": "neutral",
@@ -4995,12 +4935,12 @@ export const weapons: Weapon[] = [
         "text": "This weapon has a large melee range and deploys and holsters slower."
       },
       {
-        "kind": "positive",
-        "label": "Positive trait",
-        "text": "Gain 25% of base health on kill which overheals."
+        "kind": "negative",
+        "label": "Negative trait",
+        "text": "Equipping a shield reduces health on kill to 25%."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/katana-3d8f9b5fd1.webp",
+    "iconUrl": "tc2-assets/weapons/katana-d9fc792352.webp",
     "types": [
       "Melee"
     ]
@@ -5136,7 +5076,7 @@ export const weapons: Weapon[] = [
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "20% slower firing speed."
+        "text": "-20% slower firing speed."
       },
       {
         "kind": "negative",
@@ -5200,7 +5140,7 @@ export const weapons: Weapon[] = [
         "text": "Debuff duration is based on splash distance."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/lemonade-af447948bb.webp",
+    "iconUrl": "tc2-assets/weapons/lemonade-83ca4bb9ee.webp",
     "types": [
       "Healing"
     ]
@@ -5251,7 +5191,7 @@ export const weapons: Weapon[] = [
         "text": "-20% damage penalty."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/liberty-launcher-7fbd51a336.webp",
+    "iconUrl": "tc2-assets/weapons/liberty-launcher-d1a4c2ef85.webp",
     "types": [
       "Projectile"
     ]
@@ -5389,7 +5329,7 @@ export const weapons: Weapon[] = [
         "text": "-33% slower movement speed while active."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/m249-3f56b628a1.webp",
+    "iconUrl": "tc2-assets/weapons/m249-ad9fc088df.webp",
     "types": [
       "Hitscan"
     ]
@@ -5410,7 +5350,7 @@ export const weapons: Weapon[] = [
         "text": "Always crits."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/mac-10-727e4a4e92.webp",
+    "iconUrl": "tc2-assets/weapons/mac-10-a998b92614.webp",
     "types": [
       "Hitscan"
     ]
@@ -5477,7 +5417,7 @@ export const weapons: Weapon[] = [
         "text": "Always crits."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/machete-0242556cca.webp",
+    "iconUrl": "tc2-assets/weapons/machete-edf2a9bd57.webp",
     "types": [
       "Melee"
     ]
@@ -5523,7 +5463,7 @@ export const weapons: Weapon[] = [
         "text": "Debuff duration is based on splash distance."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/mad-milk-9f7b50465a.webp",
+    "iconUrl": "tc2-assets/weapons/mad-milk-b04f1ce38b.webp",
     "types": [
       "Utility"
     ]
@@ -5626,6 +5566,11 @@ export const weapons: Weapon[] = [
         "text": "Deals crits while the wielder is rocket jumping."
       },
       {
+        "kind": "positive",
+        "label": "Positive trait",
+        "text": "Jumping once upon landing in a short window retains the crit."
+      },
+      {
         "kind": "negative",
         "label": "Negative trait",
         "text": "-30% damage penalty."
@@ -5633,25 +5578,10 @@ export const weapons: Weapon[] = [
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "20% slower firing speed."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "This weapon deploys and holsters 25% slower."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "+50% more knockback vulnerability."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "Damage is reduced by 20% if the wielder is moving slower than 30 studs per second while crit boosted. (Unlisted)"
+        "text": "+30% more knockback vulnerability."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/market-gardener-149b131246.webp",
+    "iconUrl": "tc2-assets/weapons/market-gardener-3d2538dde8.webp",
     "types": [
       "Melee"
     ]
@@ -5679,7 +5609,7 @@ export const weapons: Weapon[] = [
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "30% slower holster speed while buffed or debuffed."
+        "text": "-30% slower holster speed while buffed or debuffed."
       },
       {
         "kind": "negative",
@@ -5692,7 +5622,7 @@ export const weapons: Weapon[] = [
         "text": "Rockets arc."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/maverick-c3522f2772.webp",
+    "iconUrl": "tc2-assets/weapons/maverick-7653dd5c59.webp",
     "types": [
       "Projectile"
     ]
@@ -5715,42 +5645,17 @@ export const weapons: Weapon[] = [
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "+40% move speed when spun up."
-      },
-      {
-        "kind": "positive",
-        "label": "Positive trait",
-        "text": "+30% move speed when firing."
+        "text": "-40% reduction in movement penalty when spun up."
       },
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "-25% clip size."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "5 ammo consumed per second when spun up."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "No ammo from dispensers when active."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "-50% strafing speed when spun up."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "Unable to crouch when spun up."
+        "text": "-15% damage penalty."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/maxine-cbf08f69b0.webp",
+    "iconUrl": "tc2-assets/weapons/maxine-c4c6d2bf1b.webp",
     "types": [
-      "Utility"
+      "Hitscan"
     ]
   },
   {
@@ -5812,7 +5717,7 @@ export const weapons: Weapon[] = [
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "20% slower firing speed."
+        "text": "-20% slower firing speed."
       },
       {
         "kind": "negative",
@@ -5838,32 +5743,27 @@ export const weapons: Weapon[] = [
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "Press 'JUMP' key in the air to dash in a direction and slow your descent."
+        "text": "Press 'JUMP' in the air to dash in the direction you're facing."
       },
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "+100% jump height bonus."
-      },
-      {
-        "kind": "positive",
-        "label": "Positive trait",
-        "text": "Full air movement control."
+        "text": "After dashing, hold 'JUMP' to glide for 3 seconds."
       },
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "Dashing requires stamina."
+        "text": "Gliding reduces air control by -50%."
       },
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "Each dash consumes 33% stamina."
+        "text": "Taking damage while gliding reduces speed."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/mercy-kill-6d80331d6a.webp",
+    "iconUrl": "tc2-assets/weapons/mercy-kill-a6ac8250e7.webp",
     "types": [
-      "Utility"
+      "Hitscan"
     ]
   },
   {
@@ -5882,7 +5782,7 @@ export const weapons: Weapon[] = [
         "text": "+10% explosive resistance when spun up."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/minigun-17112b997c.webp",
+    "iconUrl": "tc2-assets/weapons/minigun-6e1570de2d.webp",
     "types": [
       "Hitscan"
     ]
@@ -5918,7 +5818,7 @@ export const weapons: Weapon[] = [
         "text": "This weapon deploys 50% slower."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/mischievous-machete-bcaade1211.webp",
+    "iconUrl": "tc2-assets/weapons/mischievous-machete-dbe398b7ec.webp",
     "types": [
       "Melee"
     ]
@@ -5956,6 +5856,11 @@ export const weapons: Weapon[] = [
       {
         "kind": "positive",
         "label": "Positive trait",
+        "text": "On Hit Teammate: Remove debuffs on teammate and restores 50 health."
+      },
+      {
+        "kind": "positive",
+        "label": "Positive trait",
         "text": "+25% faster weapon switch speed."
       },
       {
@@ -5989,7 +5894,7 @@ export const weapons: Weapon[] = [
         "text": "Always mini-crits."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/mod-max-94cf45caec.webp",
+    "iconUrl": "tc2-assets/weapons/mod-max-e1aa6cdb9e.webp",
     "types": [
       "PDA"
     ]
@@ -6058,42 +5963,17 @@ export const weapons: Weapon[] = [
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "+40% move speed when spun up."
-      },
-      {
-        "kind": "positive",
-        "label": "Positive trait",
-        "text": "+30% move speed when firing."
+        "text": "-40% reduction in movement penalty when spun up."
       },
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "-25% clip size."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "5 ammo consumed per second when spun up."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "No ammo from dispensers when active."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "-50% strafing speed when spun up."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "Unable to crouch when spun up."
+        "text": "-15% damage penalty."
       }
     ],
     "iconUrl": "tc2-assets/weapons/monitor-of-duty-5224726bc4.webp",
     "types": [
-      "Utility"
+      "Hitscan"
     ]
   },
   {
@@ -6106,7 +5986,7 @@ export const weapons: Weapon[] = [
     "capacity": 6,
     "ammo": 32,
     "attributes": [],
-    "iconUrl": "tc2-assets/weapons/mule-mauler-600-d75a9dc2ca.webp",
+    "iconUrl": "tc2-assets/weapons/mule-mauler-600-162add9714.webp",
     "types": [
       "Hitscan"
     ]
@@ -6224,7 +6104,7 @@ export const weapons: Weapon[] = [
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "40% more accurate."
+        "text": "+40% more accurate."
       },
       {
         "kind": "negative",
@@ -6237,7 +6117,7 @@ export const weapons: Weapon[] = [
         "text": "-50% max reserve ammo."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/noisy-cricket-1bcf23dd32.webp",
+    "iconUrl": "tc2-assets/weapons/noisy-cricket-7f1e17d1ef.webp",
     "types": [
       "Hitscan"
     ]
@@ -6315,6 +6195,27 @@ export const weapons: Weapon[] = [
     ]
   },
   {
+    "name": "One Man Jolly",
+    "classNames": [
+      "Brute"
+    ],
+    "slot": "Primary",
+    "source": "Code",
+    "capacity": 200,
+    "ammo": null,
+    "attributes": [
+      {
+        "kind": "positive",
+        "label": "Positive trait",
+        "text": "+10% explosive resistance when spun up."
+      }
+    ],
+    "iconUrl": "tc2-assets/weapons/one-man-jolly-8607c0a084.webp",
+    "types": [
+      "Hitscan"
+    ]
+  },
+  {
     "name": "Original",
     "classNames": [
       "Trooper"
@@ -6356,7 +6257,7 @@ export const weapons: Weapon[] = [
         "text": "+10% faster move speed on wearer."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/overdrive-dca99e04c8.webp",
+    "iconUrl": "tc2-assets/weapons/overdrive-332de42f67.webp",
     "types": [
       "Utility"
     ]
@@ -6444,7 +6345,7 @@ export const weapons: Weapon[] = [
         "text": "Deployed parachutes reduces your air strafing by -50% and reduces your speed."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/parabomber-0c628f3a46.webp",
+    "iconUrl": "tc2-assets/weapons/parabomber-d31d7624a0.webp",
     "types": [
       "Hitscan"
     ]
@@ -6475,7 +6376,7 @@ export const weapons: Weapon[] = [
         "text": "20% slower reload speed."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/perceptionist-86b097c394.webp",
+    "iconUrl": "tc2-assets/weapons/perceptionist-cf2ee38348.webp",
     "types": [
       "Hitscan"
     ]
@@ -6536,7 +6437,7 @@ export const weapons: Weapon[] = [
         "text": "Deals only 20% damage to buildings."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/personal-death-ray-61122fff98.webp",
+    "iconUrl": "tc2-assets/weapons/personal-death-ray-338c77276d.webp",
     "types": [
       "PDA"
     ]
@@ -6618,7 +6519,7 @@ export const weapons: Weapon[] = [
         "text": "Airblast destroys projectiles."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/phlogistinator-1d976238fd.webp",
+    "iconUrl": "tc2-assets/weapons/phlogistinator-6ed2eaa4ec.webp",
     "types": [
       "Projectile"
     ]
@@ -6927,7 +6828,7 @@ export const weapons: Weapon[] = [
         "text": "-20% damage penalty."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/rally-racket-cd72dc0a7c.webp",
+    "iconUrl": "tc2-assets/weapons/rally-racket-a1b425c446.webp",
     "types": [
       "Melee",
       "Projectile"
@@ -6990,7 +6891,7 @@ export const weapons: Weapon[] = [
         "text": "Regenerates after 30 seconds."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/razorback-9e765feb03.webp",
+    "iconUrl": "tc2-assets/weapons/razorback-d2fb4bf785.webp",
     "types": [
       "Utility"
     ]
@@ -7033,7 +6934,7 @@ export const weapons: Weapon[] = [
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "20% slower reload time."
+        "text": "-20% slower reload time."
       }
     ],
     "iconUrl": "tc2-assets/weapons/re-coil-467a445013.webp",
@@ -7123,7 +7024,7 @@ export const weapons: Weapon[] = [
         "text": "Marked for death while hauling buildings."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/rescue-ranger-b7adad2e48.webp",
+    "iconUrl": "tc2-assets/weapons/rescue-ranger-ee99accb57.webp",
     "types": [
       "PDA"
     ]
@@ -7190,7 +7091,7 @@ export const weapons: Weapon[] = [
         "text": "Deals 33% less damage vs sentries disabled by your sapper."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/revolver-d20819e855.webp",
+    "iconUrl": "tc2-assets/weapons/revolver-5330bdd9f0.webp",
     "types": [
       "PDA"
     ]
@@ -7239,20 +7140,15 @@ export const weapons: Weapon[] = [
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "Honorbound: Once drawn, sheathing deals 25 damage to yourself unless it kills."
+        "text": "Honorbound: Once drawn, sheathing deals 50 damage to yourself unless it kills."
       },
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "+25% damage vulnerability on wearer."
-      },
-      {
-        "kind": "positive",
-        "label": "Positive trait",
-        "text": "Gain 25% of base health on kill which overheals."
+        "text": "Equipping a shield reduces health on kill to 25%."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/rising-sun-katana-e43fa6c751.webp",
+    "iconUrl": "tc2-assets/weapons/rising-sun-katana-884c73d81b.webp",
     "types": [
       "Melee"
     ]
@@ -7339,7 +7235,7 @@ export const weapons: Weapon[] = [
         "text": "Wearer cannot carry the intelligence briefcase."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/rocket-jumper-2338917fd2.webp",
+    "iconUrl": "tc2-assets/weapons/rocket-jumper-77b9242a9d.webp",
     "types": [
       "Utility"
     ]
@@ -7438,7 +7334,7 @@ export const weapons: Weapon[] = [
         "text": "Placing a sapper does not remove your disguise."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/sapper-7bee1a187e.webp",
+    "iconUrl": "tc2-assets/weapons/sapper-72a94936a1.webp",
     "types": [
       "PDA"
     ]
@@ -7469,7 +7365,7 @@ export const weapons: Weapon[] = [
         "text": "+50% health from packs on wearer."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/saw-385e5cd6a3.webp",
+    "iconUrl": "tc2-assets/weapons/saw-538bdcb8cb.webp",
     "types": [
       "Melee"
     ]
@@ -7495,7 +7391,7 @@ export const weapons: Weapon[] = [
         "text": "Deals 20% less damage under 40 studs and over 120 studs."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/scythe-for-sore-eyes-dd681ac61e.webp",
+    "iconUrl": "tc2-assets/weapons/scythe-for-sore-eyes-f600458205.webp",
     "types": [
       "Hitscan"
     ]
@@ -7583,14 +7479,14 @@ export const weapons: Weapon[] = [
         "text": "Always crits."
       },
       {
-        "kind": "positive",
-        "label": "Positive trait",
-        "text": "Deals mini-crits while the wielder is blast jumping."
+        "kind": "neutral",
+        "label": "Neutral note",
+        "text": "The first hit will creates an explosion which deals 70 damage."
       },
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "No self inflicted blast damage taken while airborne."
+        "text": "Deals mini-crits while the wielder is blast jumping."
       },
       {
         "kind": "negative",
@@ -7600,17 +7496,7 @@ export const weapons: Weapon[] = [
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "This weapon deploys 50% slower."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "50% more knockback vulnerability."
-      },
-      {
-        "kind": "neutral",
-        "label": "Neutral note",
-        "text": "The first hit will creates an explosion which deals 60 damage."
+        "text": "+30% more knockback vulnerability."
       }
     ],
     "iconUrl": "tc2-assets/weapons/shock-and-awe-b1f1244c0c.webp",
@@ -7861,7 +7747,7 @@ export const weapons: Weapon[] = [
         "text": "Deals 20% less damage under 40 studs and over 120 studs."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/skullbuster-e4a991c63d.webp",
+    "iconUrl": "tc2-assets/weapons/skullbuster-3629bc5877.webp",
     "types": [
       "Hitscan"
     ]
@@ -7974,7 +7860,7 @@ export const weapons: Weapon[] = [
         "text": "Deals 20% less damage under 40 studs and over 120 studs."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/sniper-rifle-3e56c4adc6.webp",
+    "iconUrl": "tc2-assets/weapons/sniper-rifle-f6b1b07254.webp",
     "types": [
       "Hitscan"
     ]
@@ -8020,7 +7906,7 @@ export const weapons: Weapon[] = [
         "text": "This weapon reloads its entire clip at once."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/soda-popper-1ee5e361c4.webp",
+    "iconUrl": "tc2-assets/weapons/soda-popper-805b89a1a0.webp",
     "types": [
       "Hitscan"
     ]
@@ -8197,7 +8083,7 @@ export const weapons: Weapon[] = [
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "20% slower reload time on primary."
+        "text": "-20% slower reload time on primary."
       },
       {
         "kind": "negative",
@@ -8357,42 +8243,37 @@ export const weapons: Weapon[] = [
       {
         "kind": "neutral",
         "label": "Neutral note",
-        "text": "Allows the Agent to mark enemy players or buildings with a highlight for 10 seconds."
-      },
-      {
-        "kind": "positive",
-        "label": "Positive trait",
-        "text": "Marked enemy deaths will grant an Assist charge"
-      },
-      {
-        "kind": "positive",
-        "label": "Positive trait",
-        "text": "Marked enemies will receive -35% heaing from all sources."
-      },
-      {
-        "kind": "positive",
-        "label": "Positive trait",
-        "text": "Press 'RELOAD' while active to use an Assist charge for 5 seconds of mini-crits"
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "Can only hold one Assist charge at a time."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "Can only mark 2 targets at a time."
-      },
-      {
-        "kind": "negative",
-        "label": "Negative trait",
-        "text": "Cannot sap buildings."
+        "text": "'Alt-Fire': Aim down camera"
       },
       {
         "kind": "neutral",
         "label": "Neutral note",
-        "text": "I've covered wars, you know."
+        "text": "Photos taken of enemies will mark them, fading over time"
+      },
+      {
+        "kind": "neutral",
+        "label": "Neutral note",
+        "text": "Mark is seen through walls, lasting 10 seconds, can only mark 1 enemy"
+      },
+      {
+        "kind": "positive",
+        "label": "Positive trait",
+        "text": "Marked enemy deaths will give an Assist charge, can only have one charge"
+      },
+      {
+        "kind": "positive",
+        "label": "Positive trait",
+        "text": "Press 'RELOAD' while active to use a charge, giving 5 seconds of mini-crits"
+      },
+      {
+        "kind": "positive",
+        "label": "Positive trait",
+        "text": "Marked buildings take +25% more damage from you"
+      },
+      {
+        "kind": "negative",
+        "label": "Negative trait",
+        "text": "Highlight duration is based on distance"
       }
     ],
     "iconUrl": "tc2-assets/weapons/spy-camera-c711cd42a1.webp",
@@ -8645,17 +8526,17 @@ export const weapons: Weapon[] = [
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "+50% greater jump height on wearer"
+        "text": "+50% greater jump height on wearer."
       },
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "+250% air control on wearer"
+        "text": "+250% air control on wearer."
       },
       {
         "kind": "positive",
         "label": "Positive trait",
-        "text": "Wearer deals 3x stomp damage"
+        "text": "Wearer deals 3x stomp damage."
       }
     ],
     "iconUrl": "tc2-assets/weapons/super-sneakers-d2baee8a24.webp",
@@ -8694,7 +8575,7 @@ export const weapons: Weapon[] = [
         "text": "Cannot gain Supercharge while under the effect of another Supercharge."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/supersaw-f02d50d3de.webp",
+    "iconUrl": "tc2-assets/weapons/supersaw-e29391860b.webp",
     "types": [
       "Melee"
     ]
@@ -8776,7 +8657,7 @@ export const weapons: Weapon[] = [
         "text": "-25 max health on wearer."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/swift-stiletto-d40fa56129.webp",
+    "iconUrl": "tc2-assets/weapons/swift-stiletto-a1d2db15f9.webp",
     "types": [
       "PDA"
     ]
@@ -8848,7 +8729,7 @@ export const weapons: Weapon[] = [
         "text": "+50% more falloff. (Unlisted)."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/syringe-smg-508e6f3583.webp",
+    "iconUrl": "tc2-assets/weapons/syringe-smg-d768ab323f.webp",
     "types": [
       "Hitscan",
       "Projectile"
@@ -9089,7 +8970,7 @@ export const weapons: Weapon[] = [
         "text": "-25% clip size."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/tomislav-6dc09fa5d0.webp",
+    "iconUrl": "tc2-assets/weapons/tomislav-d6f8a87e24.webp",
     "types": [
       "Hitscan"
     ]
@@ -9176,7 +9057,7 @@ export const weapons: Weapon[] = [
         "text": "-40% damage penalty."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/tunnel-rat-2ac61741ed.webp",
+    "iconUrl": "tc2-assets/weapons/tunnel-rat-1f686cc48b.webp",
     "types": [
       "Melee"
     ]
@@ -9207,7 +9088,7 @@ export const weapons: Weapon[] = [
         "text": "Wearer is immune to the effects of afterburn."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/turtle-rock-8f09236617.webp",
+    "iconUrl": "tc2-assets/weapons/turtle-rock-fd9d3d6b4f.webp",
     "types": [
       "Utility"
     ]
@@ -9233,7 +9114,7 @@ export const weapons: Weapon[] = [
         "text": "Shoots a pipe grenade projectile with an arcing path that deals 100 damage. Has a clip of 4 with a 1 second reload for each individual pipe."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/twin-turbolence-3d6dc1b4ae.webp",
+    "iconUrl": "tc2-assets/weapons/twin-turbolence-261711b54f.webp",
     "types": [
       "Projectile"
     ]
@@ -9371,7 +9252,7 @@ export const weapons: Weapon[] = [
         "text": "This weapon deploys and holsters 50% slower."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/warrior-s-spirit-67934f6423.webp",
+    "iconUrl": "tc2-assets/weapons/warrior-s-spirit-ad1b602cb8.webp",
     "types": [
       "Melee"
     ]
@@ -9453,7 +9334,7 @@ export const weapons: Weapon[] = [
         "text": "20% slower firing speed."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/widowmaker-920b2309f6.webp",
+    "iconUrl": "tc2-assets/weapons/widowmaker-9dd882086a.webp",
     "types": [
       "Hitscan"
     ]
@@ -9699,7 +9580,7 @@ export const weapons: Weapon[] = [
         "text": "Sentries are disabled for 1 seconds after becoming unwrangled."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/wrangler-e2b2d92310.webp",
+    "iconUrl": "tc2-assets/weapons/wrangler-dac315b6fc.webp",
     "types": [
       "Hitscan"
     ]
@@ -9779,7 +9660,7 @@ export const weapons: Weapon[] = [
       {
         "kind": "negative",
         "label": "Negative trait",
-        "text": "30% slower reload time. (Unlisted)"
+        "text": "-30% slower reload time."
       }
     ],
     "iconUrl": "tc2-assets/weapons/wrecker-s-yard-41c7ad347f.webp",
@@ -9808,7 +9689,7 @@ export const weapons: Weapon[] = [
         "text": "Upgrades, repairs, and speeds up construction of friendly buildings on hit."
       }
     ],
-    "iconUrl": "tc2-assets/weapons/wrench-43cf0bc890.webp",
+    "iconUrl": "tc2-assets/weapons/wrench-314a5564a7.webp",
     "types": [
       "PDA"
     ]

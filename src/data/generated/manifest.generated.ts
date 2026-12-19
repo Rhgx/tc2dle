@@ -1,19 +1,19 @@
 export const generatedManifest = {
-  "generatedAt": "2026-11-08T14:21:11.899Z",
+  "generatedAt": "2026-12-19T17:25:48.439Z",
   "weapons": {
-    "count": 248,
-    "assetCount": 247,
-    "assetBytes": 2691366
+    "count": 249,
+    "assetCount": 248,
+    "assetBytes": 3706656
   },
   "maps": {
-    "count": 119,
-    "assetCount": 119,
-    "assetBytes": 15692248
+    "count": 120,
+    "assetCount": 120,
+    "assetBytes": 15785702
   },
   "cosmetics": {
-    "count": 442,
-    "assetCount": 442,
-    "assetBytes": 4798730
+    "count": 450,
+    "assetCount": 450,
+    "assetBytes": 5050342
   },
   "loadingScreens": {
     "count": 29,

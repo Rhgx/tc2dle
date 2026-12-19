@@ -1,5 +1,5 @@
 import { JSDOM } from "jsdom";
-import { fetchInfoboxImageUrl, getImageUrl } from "./shared/assets.ts";
+import { getImageUrl } from "./shared/assets.ts";
 import { cleanText, normalizeName } from "./shared/text.ts";
 import type { ScrapedCosmetic } from "./types.ts";
 
@@ -41,41 +41,7 @@ export async function scrapeCosmeticsFromWiki(): Promise<ScrapedCosmetic[]> {
   if (!html) throw new Error("TC2 cosmetics wiki API returned no rendered HTML.");
   const cosmetics = parseCosmeticsHtml(html);
   if (cosmetics.length < 50) throw new Error(`Scrape returned only ${cosmetics.length} cosmetics.`);
-  return addPendingWikiCosmetics(cosmetics);
-}
-
-// Typical Horrors VI cosmetics that the wiki's Cosmetics page does not list yet. Classes and slots come from
-// each page's infobox (equip region Hat = Head, Misc = Misc, Outfit = Body). Each one is skipped once the
-// Cosmetics page includes it, so entries can be removed after the wiki catches up.
-const PENDING_WIKI_COSMETICS: Array<Omit<ScrapedCosmetic, "imageUrl">> = [
-  { name: "Pantheon Pacer", usedBy: ["Flanker"], slots: ["Body", "Head", "Misc"] },
-  { name: "Asphodel Roamer", usedBy: ["Trooper"], slots: ["Body", "Head", "Misc"] },
-  { name: "Bronze Bastion", usedBy: ["Arsonist"], slots: ["Body", "Head"] },
-  { name: "Flame Grilled", usedBy: ["Arsonist"], slots: ["Body", "Head", "Misc"] },
-  { name: "Shadow of Styx", usedBy: ["Arsonist"], slots: ["Body", "Head", "Misc"] },
-  { name: "300th", usedBy: ["Annihilator"], slots: ["Body", "Head", "Misc"] },
-  { name: "Flag Finish", usedBy: ["Brute"], slots: ["Body", "Head", "Misc"] },
-  { name: "Olympian", usedBy: ["Brute"], slots: ["Body", "Head", "Misc"] },
-  { name: "Godsmith", usedBy: ["Mechanic"], slots: ["Body", "Head", "Misc"] },
-  { name: "Belvedere", usedBy: ["Doctor"], slots: ["Body", "Head", "Misc"] },
-  { name: "Hypnus Somnus", usedBy: ["Doctor"], slots: ["Body", "Head"] },
-  { name: "Humble Hunter", usedBy: ["Marksman"], slots: ["Head"] },
-  { name: "Natural Instinct", usedBy: ["Marksman"], slots: ["Body", "Head", "Misc"] },
-  { name: "Mamba Mori", usedBy: ["Agent"], slots: ["Head"] },
-  { name: "Proud Vendetta", usedBy: ["Agent"], slots: ["Body", "Head"] },
-];
-
-async function addPendingWikiCosmetics(cosmetics: ScrapedCosmetic[]): Promise<ScrapedCosmetic[]> {
-  const listed = new Set(cosmetics.map((cosmetic) => cosmetic.name.toLowerCase()));
-  const pending: ScrapedCosmetic[] = [];
-  for (const cosmetic of PENDING_WIKI_COSMETICS) {
-    if (listed.has(cosmetic.name.toLowerCase())) {
-      console.log(`[scrape] Cosmetics: the Cosmetics page now lists ${cosmetic.name}; remove it from PENDING_WIKI_COSMETICS.`);
-      continue;
-    }
-    pending.push({ ...cosmetic, imageUrl: await fetchInfoboxImageUrl(cosmetic.name) });
-  }
-  return [...cosmetics, ...pending].sort((a, b) => a.name.localeCompare(b.name));
+  return cosmetics;
 }
 
 function parseCosmeticsHtml(html: string): ScrapedCosmetic[] {
@@ -83,12 +49,12 @@ function parseCosmeticsHtml(html: string): ScrapedCosmetic[] {
   const doc = dom.window.document;
   const cosmetics: CosmeticRow[] = [];
 
-  doc.querySelectorAll("table.navbox__container").forEach((table) => {
+  doc.querySelectorAll(".navbox__container").forEach((table) => {
     const tableName = getTableName(table);
     if (!tableName || !ALLOWED_TABLES.has(tableName)) return;
 
     const usedBy = tableName === "All-Class" ? "All Classes" : tableName;
-    table.querySelectorAll("table.navbox__image-table").forEach((slotTable) => {
+    table.querySelectorAll(".navbox__image-table").forEach((slotTable) => {
       const slot = normalizeSlot(slotTable.querySelector(".navbox__image-header-cell")?.textContent || "");
       if (!slot) return;
 
@@ -103,7 +69,9 @@ function parseCosmeticsHtml(html: string): ScrapedCosmetic[] {
 }
 
 function getTableName(table: Element): string {
-  const headerText = cleanText(table.querySelector(".navbox__header-cell")?.childNodes?.[0]?.textContent || table.querySelector(".navbox__header-cell")?.textContent || "");
+  const header = table.querySelector(".navbox__header-cell");
+  header?.querySelectorAll("style, .vte").forEach((element) => element.remove());
+  const headerText = cleanText(header?.textContent || "");
   const match = headerText.match(CLASS_TABLE_PATTERN);
   return match ? cleanText(match[1]) : "";
 }
